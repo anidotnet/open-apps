@@ -11,17 +11,23 @@ platforms:
   - desktop
 tags:
   - build-artifacts
+  - disk-cleanup
   - cargo
-  - cleaner
-  - cleanup
-  - cross-platform
   - dart
-  - desktop-app
-  - developer-tools
+licenses:
+  - gpl-3.0
 links:
-  website: https://kruftle.dizitart.com/?utm_source=openapps&utm_medium=directory&utm_campaign=listing
+  website: https://kruftle.dizitart.com/
 whyListed:
-  - "Real desktop app built with Flutter and Riverpod; Handles 50 toolchains, nested projects and a dry run; Open source with signed releases and a Homebrew tap."
+  - "Runs each toolchain's own clean command across 50 toolchains and nested projects, with a dry run first."
+  - "A complete desktop app built with Flutter and Riverpod, for developers who want to study one."
+caveats:
+  - "Young project (first release August 2026), listed as an exception to the 50-star guideline because it is a complete desktop app for three systems with regular releases."
+  - "Builds are unsigned, so the system may warn on the first start."
+seo:
+  index: false
+  title: "kruftle: Clean Up Build Artifacts"
+  description: "kruftle frees disk space by running each toolchain's own clean command on macOS, Windows and Linux. Open source under the GPL, with a dry run."
 addedAt: 2026-12-19
 submittedBy: anidotnet
 ---
